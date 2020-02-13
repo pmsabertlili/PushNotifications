@@ -25,7 +25,6 @@ node_modules/
 *.VC.db
 *.VC.VC.opendb
 .vs/
-.vscode/
 *.vcxproj
 *.vcxproj.user
 *.vcxproj.filters
@@ -39,3 +38,4 @@ node_modules/
 /brightray/brightray.v12.suo
 /brightray/brightray.xcodeproj/
 *.provisionprofile
+config.bat
