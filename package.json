@@ -8,7 +8,7 @@
   "author": "Khoa Pham <onmyway133@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "start": "npx electron main.js",
+    "start": "node init && npx electron main.js",
     "pack": "electron-builder --dir",
     "dist": "electron-builder"
   },
@@ -39,13 +39,12 @@
     "electron-store": "^2.0.0",
     "fs-extra": "^8.1.0",
     "material-ui": "0.20.1",
-    "node-fetch": "^1.7.2",
     "react": "16.2.0",
     "react-dom": "16.2.0",
     "react-tap-event-plugin": "3.0.2"
   },
   "devDependencies": {
-    "electron": "^6.1.12",
+    "electron": "^13.6.6",
     "electron-builder": "22.7.0"
   }
 }
